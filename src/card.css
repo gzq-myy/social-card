@@ -18,7 +18,7 @@
   --space: calc(22px * var(--spacing-scale));
   --header-gap: calc(28px * var(--spacing-scale));
   --footer-gap: calc(20px * var(--spacing-scale));
-  --list-space: calc(24px * var(--spacing-scale));
+  --list-space: calc(18px * var(--spacing-scale));
   --list-column: calc(46px * var(--type-scale));
   --card-image-radius: 10px;
   position: relative;
@@ -184,10 +184,14 @@
 .layout-list .paper-markdown > :where(ol, ul) > li {
   --list-line: calc(21px * 1.68 * var(--type-scale));
   display: flex; align-items: flex-start; list-style: none;
-  margin: var(--list-space) 0 0; padding: 0;
+  margin: 0; padding: 0;
   font-size: calc(21px * var(--type-scale)); line-height: 1.68;
 }
-.layout-list .paper-markdown > :where(ol, ul) > li:first-child { margin-top: 0; }
+.layout-list .paper-markdown > :where(ol, ul) > li + li {
+  margin-top: var(--list-space);
+  padding-top: var(--list-space);
+  border-top: 1px solid var(--paper-line);
+}
 .list-index, .list-bullet, .list-task-marker {
   flex: 0 0 var(--list-column);
   padding-inline-end: .3em;
@@ -195,7 +199,7 @@
 }
 .list-index {
   min-inline-size: max-content;
-  font: 600 calc(24px * var(--type-scale))/1.47 Charter, Georgia, var(--card-serif);
+  font: 600 calc(23px * var(--type-scale))/var(--list-line) Charter, Georgia, var(--card-serif);
   font-variant-numeric: tabular-nums;
   letter-spacing: normal;
 }
