@@ -11,15 +11,6 @@ describe('纸笺 Markdown', () => {
     expect(coverKind(renderMarkdown(local))).toBe('text')
     expect(coverKind(renderMarkdown(local, { images: { img_cover: 'data:image/png;base64,AA==' } }))).toBe('photo')
   })
-
-  test('封面仅为整段加粗的顶层段落添加 cover-tag 类，不误伤带局部加粗的副标题', () => {
-    const html = renderMarkdown('# 标题\n\n这里有**重点**说明\n\n**写作 × 设计**\n\n**标签一** 与 **标签二**', { layout: 'cover' })
-    expect(html).toContain('<p>这里有<strong>重点</strong>说明</p>')
-    expect(html).toContain('<p class="cover-tag"><strong>写作 × 设计</strong></p>')
-    expect(html).toContain('<p><strong>标签一</strong> 与 <strong>标签二</strong></p>')
-    expect(renderMarkdown('**写作 × 设计**', { layout: 'body' })).not.toContain('cover-tag')
-  })
-
   test('行内高亮可嵌套强调，不改写转义符和代码中的标记', () => {
     const html = renderMarkdown('前文 ==高亮 **重点**== 后文，\\==转义==，`==code==`。')
     expect(html).toContain('<mark>高亮 <strong>重点</strong></mark>')

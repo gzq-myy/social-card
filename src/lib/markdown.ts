@@ -44,20 +44,6 @@ export const md = new MarkdownIt({ html: false, linkify: true })
 const validateLink = md.validateLink
 md.validateLink = (url) => localImage.test(url) || validateLink(url)
 
-function isSoleStrong(children?: Token[]) {
-  if (!children || children.length < 3) return false
-  if (children[0].type !== 'strong_open' || children[children.length - 1].type !== 'strong_close') return false
-  let depth = 0
-  for (let i = 0; i < children.length; i++) {
-    const type = children[i].type
-    if (type === 'image') return false
-    if (type === 'strong_open') depth++
-    else if (type === 'strong_close') depth--
-    if (depth === 0 && i < children.length - 1) return false
-  }
-  return depth === 0
-}
-
 md.inline.ruler.before('text', 'paper_mark', (state, silent) => {
   const marker = 0x3d
   if (silent || !state.src.startsWith('==', state.pos) || state.src.charCodeAt(state.pos - 1) === marker) return false
@@ -100,9 +86,7 @@ md.inline.ruler.before('text', 'paper_line_break', (state, silent) => {
 
 md.core.ruler.after('inline', 'paper_blocks', (state) => {
   const tokens = state.tokens
-  const layout = (state.env as MarkdownEnv).layout
-  const listLayout = layout === 'list'
-  const coverLayout = layout === 'cover'
+  const listLayout = (state.env as MarkdownEnv).layout === 'list'
   let listRow = false
   let nextListIndex: number | undefined
   for (let index = 0; index < tokens.length; index++) {
@@ -117,8 +101,6 @@ md.core.ruler.after('inline', 'paper_blocks', (state) => {
       token.tag = 'figure'
       tokens[index + 2].tag = 'figure'
       children[0].meta = { figure: true }
-    } else if (coverLayout && token.type === 'paragraph_open' && !token.hidden && token.level === 0 && isSoleStrong(children)) {
-      token.attrJoin('class', 'cover-tag')
     }
     if (token.type === 'blockquote_open' && tokens[index + 1]?.type === 'paragraph_open') {
       const inline = tokens[index + 2]
