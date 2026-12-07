@@ -1,0 +1,74 @@
+name: TOS release (Docker image + packages)
+
+# Builds the multi-arch Docker Hub image and the TOS submission packages.
+# Trigger: push a version tag such as v1.0.0 (must match config.ini version).
+# Required repository secrets: DOCKERHUB_USERNAME, DOCKERHUB_TOKEN.
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  image:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up QEMU
+        uses: docker/setup-qemu-action@v3
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Log in to Docker Hub
+        uses: docker/login-action@v3
+        with:
+          username: ${{ secrets.DOCKERHUB_USERNAME }}
+          password: ${{ secrets.DOCKERHUB_TOKEN }}
+
+      - name: Smoke test (amd64, run + health check)
+        run: |
+          docker buildx build --platform linux/amd64 -f docker/Dockerfile -t kamicard-smoke --load .
+          docker run -d --name kamicard-smoke -p 8417:8080 kamicard-smoke
+          for i in $(seq 1 20); do
+            if curl -fsS http://127.0.0.1:8417/health; then break; fi
+            sleep 2
+          done
+          curl -fsS http://127.0.0.1:8417/ | grep -q "KamiCard"
+          docker logs kamicard-smoke
+          docker rm -f kamicard-smoke
+
+      - name: Build and push multi-arch image
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: docker/Dockerfile
+          platforms: linux/amd64,linux/arm64
+          push: true
+          tags: |
+            ${{ secrets.DOCKERHUB_USERNAME }}/kamicard:${{ github.ref_name }}
+            ${{ secrets.DOCKERHUB_USERNAME }}/kamicard:1.0.0
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+  packages:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build TOS submission packages
+        run: bash tos/build-packages.sh
+
+      - name: Attach packages to the GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            release/kamicard_x86_64.tar.gz
+            release/kamicard_x86_64.tar.gz.sha256
+            release/kamicard_aarch64.tar.gz
+            release/kamicard_aarch64.tar.gz.sha256
+          generate_release_notes: true
