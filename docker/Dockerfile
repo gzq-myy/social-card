@@ -7,13 +7,13 @@
 # the running container needs no network for fonts.
 # syntax=docker/dockerfile:1
 
-FROM node:22-alpine AS build
+FROM oven/bun:1-alpine AS build
 WORKDIR /app
-COPY package.json package-lock.json ./
-RUN npm ci --no-audit --no-fund
+COPY package.json bun.lock ./
+RUN bun install --frozen-lockfile
 COPY . .
-RUN node scripts/fetch-fonts.mjs
-RUN npm run build
+RUN bun scripts/fetch-fonts.mjs
+RUN bun run build
 
 FROM nginx:1.27-alpine
 COPY docker/nginx.conf /etc/nginx/nginx.conf
