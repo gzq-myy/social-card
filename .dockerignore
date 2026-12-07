@@ -1,0 +1,8 @@
+.git
+node_modules
+dist
+examples/部署验证输出
+*.log
+.DS_Store
+# Fonts are downloaded during image build (scripts/fetch-fonts.mjs)
+public/fonts/*.ttf

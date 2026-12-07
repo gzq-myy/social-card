@@ -1,0 +1,181 @@
+[zh-cn]
+name = "纸笺 KamiCard"
+auth = "gao"
+descript = "纸笺 KamiCard 是一款自托管的 Markdown 社交卡片工作室。在浏览器里用 Markdown 写内容，自动分页排版成小红书 3:4、9:16 与 X 4:5、16:9 等尺寸的卡片套图，内置 8 套纸张主题、代码高亮、封面/清单/金句版式与溢出提醒，导出 PNG 或 ZIP。草稿保存在浏览器本地，无需注册账号，数据不出你的 NAS。"
+release_note = "1. 首次发布：Markdown 编辑、自动分页、8 套主题、多尺寸导出 PNG/ZIP。"
+important = "需要从 TOS 应用中心安装并启用 DockerEngine。草稿保存在浏览器本地存储中，更换浏览器或清理缓存会丢失，请及时导出。本应用为端口模式网页服务，请勿将端口直接暴露到公网。"
+
+[zh-hk]
+name = "紙箋 KamiCard"
+auth = "gao"
+descript = "紙箋 KamiCard 是一款自託管的 Markdown 社交卡片工作室。在瀏覽器裡用 Markdown 寫內容，自動分頁排版成小紅書 3:4、9:16 與 X 4:5、16:9 等尺寸的卡片套圖，內置 8 套紙張主題、程式碼高亮、封面/清單/金句版式與溢出提醒，導出 PNG 或 ZIP。草稿保存在瀏覽器本地，無需註冊帳號，數據不出你的 NAS。"
+release_note = "1. 首次發佈：Markdown 編輯、自動分頁、8 套主題、多尺寸導出 PNG/ZIP。"
+important = "需要從 TOS 應用中心安裝並啟用 DockerEngine。草稿保存在瀏覽器本地儲存中，更換瀏覽器或清理快取會遺失，請及時導出。本應用為連接埠模式網頁服務，請勿將連接埠直接暴露到公網。"
+
+[en-us]
+name = "KamiCard"
+auth = "gao"
+descript = "KamiCard is a self-hosted Markdown studio for social cards. Write in Markdown in your browser and auto-paginate into Xiaohongshu 3:4 / 9:16 and X 4:5 / 16:9 card sets, with 8 paper themes, code highlighting, cover/list/quote layouts and overflow warnings. Export PNG or ZIP. Drafts stay in your browser's local storage; no account is needed and your data never leaves your NAS."
+release_note = "1. Initial release: Markdown editing, auto-pagination, 8 themes, multi-size PNG/ZIP export."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Drafts are stored in your browser's local storage and are lost if you switch browsers or clear site data; export in time. This is a port-mode web service; do not expose the port directly to the public internet."
+
+[ko-kr]
+name = "KamiCard"
+auth = "gao"
+descript = "KamiCard는 셀프호스팅 Markdown 소셜 카드 스튜디오입니다. 브라우저에서 Markdown으로 작성하면 샤오홍슈 3:4/9:16, X 4:5/16:9 등 크기의 카드 세트로 자동 페이지 분할되며, 8가지 종이 테마, 코드 강조, 표지/목록/인용 레이아웃과 넘침 경고를 제공합니다. PNG 또는 ZIP으로 내보낼 수 있습니다. 초안은 브라우저 로컬 저장소에 보관되며 계정이 필요 없고 데이터는 NAS를 벗어나지 않습니다."
+release_note = "1. 최초 릴리스: Markdown 편집, 자동 페이지 분할, 8가지 테마, 다중 크기 PNG/ZIP 내보내기."
+important = "TOS 앱 센터에서 DockerEngine 설치 및 활성화가 필요합니다. 초안은 브라우저 로컬 저장소에 저장되며 브라우저 변경 또는 캐시 삭제 시 사라지므로 제때 내보내세요. 포트 모드 웹 서비스이므로 포트를 공인 인터넷에 직접 노출하지 마세요."
+
+[ja-jp]
+name = "KamiCard"
+auth = "gao"
+descript = "KamiCard はセルフホスト型の Markdown ソーシャルカードスタジオです。ブラウザで Markdown を書くと、小紅書 3:4/9:16 や X 4:5/16:9 などのカードセットに自動でページ分割され、8 種類の紙テーマ、コードハイライト、カバー/リスト/引用レイアウト、はみ出し警告を利用できます。PNG または ZIP で書き出せます。下書きはブラウザのローカルストレージに保存され、アカウント不要で、データは NAS の外に出ません。"
+release_note = "1. 初回リリース：Markdown 編集、自動ページ分割、8 テーマ、複数サイズの PNG/ZIP 書き出し。"
+important = "TOS アプリセンターから DockerEngine のインストールと有効化が必要です。下書きはブラウザのローカルストレージに保存されるため、ブラウザ変更やキャッシュ削除で失われます。早めに書き出してください。ポートモードの Web サービスのため、ポートをインターネットに直接公開しないでください。"
+
+[de-de]
+name = "KamiCard"
+auth = "gao"
+descript = "KamiCard ist ein selbst gehostetes Markdown-Studio für Social Cards. Schreiben Sie Markdown im Browser und lassen Sie es automatisch in Kartensets für Xiaohongshu 3:4/9:16 und X 4:5/16:9 paginieren – mit 8 Papierthemen, Code-Hervorhebung, Cover/Listen/Zitat-Layouts und Überlaufwarnungen. Export als PNG oder ZIP. Entwürfe bleiben im lokalen Browser-Speicher; kein Konto nötig, und Ihre Daten verlassen Ihr NAS nicht."
+release_note = "1. Erstveröffentlichung: Markdown-Editor, automatische Paginierung, 8 Themen, PNG/ZIP-Export in mehreren Größen."
+important = "DockerEngine muss über das TOS App Center installiert und aktiviert werden. Entwürfe werden im lokalen Browser-Speicher abgelegt und gehen beim Browserwechsel oder Löschen der Websitedaten verloren; exportieren Sie rechtzeitig. Portmodus-Webdienst – den Port nicht direkt ins öffentliche Internet exponieren."
+
+[fr-fr]
+name = "KamiCard"
+auth = "gao"
+descript = "KamiCard est un studio Markdown auto-hébergé pour cartes sociales. Écrivez en Markdown dans le navigateur et paginez automatiquement en ensembles de cartes Xiaohongshu 3:4/9:16 et X 4:5/16:9, avec 8 thèmes papier, coloration de code, mises en page couverture/liste/citation et alertes de débordement. Export PNG ou ZIP. Les brouillons restent dans le stockage local du navigateur ; aucun compte requis et vos données ne quittent pas votre NAS."
+release_note = "1. Version initiale : édition Markdown, pagination automatique, 8 thèmes, export PNG/ZIP multi-formats."
+important = "Nécessite l'installation et l'activation de DockerEngine depuis l'App Center TOS. Les brouillons sont stockés localement dans le navigateur et perdus en cas de changement de navigateur ou d'effacement des données ; exportez à temps. Service web en mode port : n'exposez pas le port directement à Internet."
+
+[it-it]
+name = "KamiCard"
+auth = "gao"
+descript = "KamiCard è uno studio Markdown self-hosted per schede social. Scrivi in Markdown nel browser e impagina automaticamente in set di schede Xiaohongshu 3:4/9:16 e X 4:5/16:9, con 8 temi carta, evidenziazione del codice, layout copertina/elenco/citazione e avvisi di overflow. Esporta in PNG o ZIP. Le bozze restano nell'archiviazione locale del browser; nessun account richiesto e i dati non lasciano mai il NAS."
+release_note = "1. Versione iniziale: editing Markdown, impaginazione automatica, 8 temi, esportazione PNG/ZIP multi-formato."
+important = "Richiede l'installazione e l'attivazione di DockerEngine dall'App Center TOS. Le bozze sono salvate localmente nel browser e si perdono cambiando browser o cancellando i dati; esporta per tempo. Servizio web in modalità porta: non esporre la porta direttamente a Internet."
+
+[es-es]
+name = "KamiCard"
+auth = "gao"
+descript = "KamiCard es un estudio Markdown autohospedado para tarjetas sociales. Escribe en Markdown en el navegador y pagina automáticamente en conjuntos de tarjetas Xiaohongshu 3:4/9:16 y X 4:5/16:9, con 8 temas de papel, resaltado de código, diseños de portada/lista/cita y avisos de desbordamiento. Exporta en PNG o ZIP. Los borradores permanecen en el almacenamiento local del navegador; sin cuenta y tus datos nunca salen del NAS."
+release_note = "1. Versión inicial: edición Markdown, paginación automática, 8 temas, exportación PNG/ZIP en varios tamaños."
+important = "Requiere instalar y activar DockerEngine desde el App Center de TOS. Los borradores se guardan localmente en el navegador y se pierden al cambiar de navegador o borrar datos; exporta a tiempo. Servicio web en modo puerto: no expongas el puerto directamente a Internet."
+
+[hu-hu]
+name = "KamiCard"
+auth = "gao"
+descript = "A KamiCard egy saját üzemeltetésű Markdown stúdió közösségi kártyákhoz. Írjon Markdownt a böngészőben, és automatikusan tördelje Xiaohongshu 3:4/9:16 és X 4:5/16:9 méretű kártyakészletekre, 8 papírtémával, kódfkiemeléssel, borító/lista/idézet elrendezésekkel és túlcsordulás-figyelmeztetésekkel. Exportálás PNG vagy ZIP formátumban. A vázlatok a böngésző helyi tárhelyén maradnak; fiók nem szükséges, és adatai nem hagyják el a NAS-t."
+release_note = "1. Első kiadás: Markdown-szerkesztés, automatikus tördelés, 8 téma, többméretű PNG/ZIP export."
+important = "A DockerEngine telepítése és engedélyezése szükséges a TOS App Centerből. A vázlatok a böngésző helyi tárhelyén tárolódnak, böngészőváltáskor vagy adat törlésekor elvesznek; exportáljon időben. Portmódú webszolgáltatás: ne tegye ki a portot közvetlenül az internetre."
+
+[pl-pl]
+name = "KamiCard"
+auth = "gao"
+descript = "KamiCard to samodzielnie hostowane studio Markdown do kart społecznościowych. Pisz w Markdown w przeglądarce i automatycznie dziel na zestawy kart Xiaohongshu 3:4/9:16 oraz X 4:5/16:9, z 8 motywami papieru, podświetlaniem kodu, układami okładki/listy/cytatu i ostrzeżeniami o przepełnieniu. Eksport PNG lub ZIP. Szkice pozostają w lokalnej pamięci przeglądarki; konto nie jest potrzebne, a dane nie opuszczają NAS."
+release_note = "1. Pierwsze wydanie: edycja Markdown, automatyczna paginacja, 8 motywów, eksport PNG/ZIP w wielu rozmiarach."
+important = "Wymaga instalacji i włączenia DockerEngine z TOS App Center. Szkice są zapisywane lokalnie w przeglądarce i znikają po zmianie przeglądarki lub wyczyszczeniu danych; eksportuj na czas. Usługa WWW w trybie portu: nie wystawiaj portu bezpośrednio do Internetu."
+
+[tr-tr]
+name = "KamiCard"
+auth = "gao"
+descript = "KamiCard, sosyal kartlar için kendi sunucunuzda barındırılan bir Markdown stüdyosudur. Tarayıcıda Markdown yazın; Xiaohongshu 3:4/9:16 ve X 4:5/16:9 kart setlerine otomatik sayfalansın. 8 kâğıt teması, kod vurgulama, kapak/liste/alıntı düzenleri ve taşma uyarıları sunar. PNG veya ZIP olarak dışa aktarın. Taslaklar tarayıcının yerel depolamasında kalır; hesap gerekmez ve verileriniz NAS'ınızdan çıkmaz."
+release_note = "1. İlk sürüm: Markdown düzenleme, otomatik sayfalama, 8 tema, çok boyutlu PNG/ZIP dışa aktarma."
+important = "TOS App Center'dan DockerEngine kurulması ve etkinleştirilmesi gerekir. Taslaklar tarayıcının yerel depolamasında saklanır; tarayıcı değişimi veya veri temizliğiyle kaybolur, zamanında dışa aktarın. Port modu web hizmetidir; portu doğrudan internete açmayın."
+
+[ru-ru]
+name = "KamiCard"
+auth = "gao"
+descript = "KamiCard — это Markdown-студия для социальных карточек с самостоятельным размещением. Пишите в Markdown в браузере, и текст автоматически разбивается на наборы карточек Xiaohongshu 3:4/9:16 и X 4:5/16:9: 8 бумажных тем, подсветка кода, макеты обложки/списка/цитаты и предупреждения о переполнении. Экспорт в PNG или ZIP. Черновики хранятся в локальном хранилище браузера; учётная запись не нужна, а данные не покидают ваш NAS."
+release_note = "1. Первый выпуск: редактирование Markdown, автоматическая разбивка на страницы, 8 тем, экспорт PNG/ZIP в нескольких размерах."
+important = "Требуется установка и включение DockerEngine из TOS App Center. Черновики хранятся локально в браузере и теряются при смене браузера или очистке данных; экспортируйте вовремя. Веб-служба в портовом режиме: не открывайте порт напрямую в интернет."
+
+[pt-pt]
+name = "KamiCard"
+auth = "gao"
+descript = "O KamiCard é um estúdio Markdown autoalojado para cartões sociais. Escreva em Markdown no navegador e pagine automaticamente em conjuntos de cartões Xiaohongshu 3:4/9:16 e X 4:5/16:9, com 8 temas de papel, destaque de código, layouts de capa/lista/citação e avisos de transbordamento. Exporte em PNG ou ZIP. Os rascunhos ficam no armazenamento local do navegador; sem conta e os seus dados nunca saem do NAS."
+release_note = "1. Versão inicial: edição Markdown, paginação automática, 8 temas, exportação PNG/ZIP em vários tamanhos."
+important = "Requer a instalação e ativação do DockerEngine a partir do TOS App Center. Os rascunhos são guardados localmente no navegador e perdem-se ao mudar de navegador ou limpar dados; exporte a tempo. Serviço web em modo de porta: não exponha a porta diretamente à Internet."
+
+[cs-cz]
+name = "KamiCard"
+auth = "gao"
+descript = "KamiCard je samostatně hostované Markdown studio pro sociální karty. Pište v Markdownu v prohlížeči a automaticky stránkujte do sad karet Xiaohongshu 3:4/9:16 a X 4:5/16:9 s 8 papírovými motivy, zvýrazněním kódu, rozvrženími obálky/seznamu/citace a varováními před přetečením. Exportujte PNG nebo ZIP. Koncepty zůstávají v místním úložišti prohlížeče; účet není potřeba a data nikdy neopouštějí váš NAS."
+release_note = "1. První vydání: editace Markdown, automatické stránkování, 8 motivů, export PNG/ZIP ve více velikostech."
+important = "Vyžaduje instalaci a povolení DockerEngine z TOS App Center. Koncepty se ukládají místně v prohlížeči a při změně prohlížeče nebo vymazání dat se ztrácejí; exportujte včas. Webová služba v režimu portu: port nevystavujte přímo do internetu."
+
+[da-dk]
+name = "KamiCard"
+auth = "gao"
+descript = "KamiCard er et selvhostet Markdown-studie til sociale kort. Skriv Markdown i browseren og paginer automatisk til kortsæt i Xiaohongshu 3:4/9:16 og X 4:5/16:9 med 8 papirtemaer, kodefremhævning, forside/liste/citat-layouts og overflow-advarsler. Eksportér PNG eller ZIP. Kladder bliver i browserens lokale lager; ingen konto nødvendig, og dine data forlader aldrig din NAS."
+release_note = "1. Første udgivelse: Markdown-redigering, automatisk paginering, 8 temaer, PNG/ZIP-eksport i flere størrelser."
+important = "Kræver, at DockerEngine installeres og aktiveres fra TOS App Center. Kladder gemmes lokalt i browseren og går tabt ved browserskift eller sletning af data; eksportér i tide. Webtjeneste i porttilstand: eksponér ikke porten direkte mod internettet."
+
+[nl-nl]
+name = "KamiCard"
+auth = "gao"
+descript = "KamiCard is een zelfgehoste Markdown-studio voor sociale kaarten. Schrijf Markdown in de browser en pagineer automatisch naar kaartsets voor Xiaohongshu 3:4/9:16 en X 4:5/16:9, met 8 papierthema's, codehighlighting, omslag/lijst/citaat-layouts en overflow-waarschuwingen. Exporteer PNG of ZIP. Concepten blijven in de lokale opslag van de browser; geen account nodig en uw gegevens verlaten uw NAS nooit."
+release_note = "1. Eerste release: Markdown bewerken, automatische paginering, 8 thema's, PNG/ZIP-export in meerdere formaten."
+important = "Vereist dat DockerEngine is geïnstalleerd en ingeschakeld via TOS App Center. Concepten worden lokaal in de browser opgeslagen en gaan verloren bij browserwissel of het wissen van gegevens; exporteer op tijd. Webservice in poortmodus: stel de poort niet rechtstreeks bloot aan internet."
+
+[nb-no]
+name = "KamiCard"
+auth = "gao"
+descript = "KamiCard er et selvhostet Markdown-studio for sosiale kort. Skriv Markdown i nettleseren og paginer automatisk til kortsett for Xiaohongshu 3:4/9:16 og X 4:5/16:9, med 8 papirtemaer, kodeutheving, forside/liste/sitat-layouter og overløpsvarsler. Eksporter PNG eller ZIP. Utkast blir i nettleserens lokale lager; ingen konto nødvendig, og dataene dine forlater aldri NAS-en."
+release_note = "1. Første utgivelse: Markdown-redigering, automatisk paginering, 8 temaer, PNG/ZIP-eksport i flere størrelser."
+important = "Krever at DockerEngine installeres og aktiveres fra TOS App Center. Utkast lagres lokalt i nettleseren og går tapt ved nettleserbytte eller sletting av data; eksporter i tide. Webtjeneste i portmodus: ikke eksponer porten direkte mot internett."
+
+[sv-se]
+name = "KamiCard"
+auth = "gao"
+descript = "KamiCard är en självhostad Markdown-studio för sociala kort. Skriv Markdown i webbläsaren och paginera automatiskt till kortuppsättningar för Xiaohongshu 3:4/9:16 och X 4:5/16:9, med 8 pappersteman, kodmarkering, omslag/lista/citat-layouter och overflow-varningar. Exportera PNG eller ZIP. Utkast stannar i webbläsarens lokala lagring; inget konto behövs och dina data lämnar aldrig din NAS."
+release_note = "1. Första versionen: Markdown-redigering, automatisk paginering, 8 teman, PNG/ZIP-export i flera storlekar."
+important = "Kräver att DockerEngine installeras och aktiveras från TOS App Center. Utkast lagras lokalt i webbläsaren och försvinner vid webbläsarbyte eller rensning av data; exportera i tid. Webbtjänst i portläge: exponera inte porten direkt mot internet."
+
+[el-gr]
+name = "KamiCard"
+auth = "gao"
+descript = "Το KamiCard είναι ένα αυτοφιλοξενούμενο στούντιο Markdown για κοινωνικές κάρτες. Γράψτε Markdown στον browser και σελιδοποιήστε αυτόματα σε σύνολα καρτών Xiaohongshu 3:4/9:16 και X 4:5/16:9, με 8 θέματα χαρτιού, επισήμανση κώδικα, διατάξεις εξωφύλλου/λίστας/παραθέματος και προειδοποιήσεις υπερχείλισης. Εξαγωγή σε PNG ή ZIP. Τα προσχέδια μένουν στην τοπική αποθήκευση του browser· δεν χρειάζεται λογαριασμός και τα δεδομένα σας δεν φεύγουν ποτέ από το NAS."
+release_note = "1. Αρχική έκδοση: επεξεργασία Markdown, αυτόματη σελιδοποίηση, 8 θέματα, εξαγωγή PNG/ZIP σε πολλά μεγέθη."
+important = "Απαιτείται εγκατάσταση και ενεργοποίηση του DockerEngine από το TOS App Center. Τα προσχέδια αποθηκεύονται τοπικά στον browser και χάνονται με αλλαγή browser ή διαγραφή δεδομένων· εξάγετε εγκαίρως. Υπηρεσία web σε λειτουργία θύρας: μην εκθέτετε τη θύρα απευθείας στο διαδίκτυο."
+
+[ro-ro]
+name = "KamiCard"
+auth = "gao"
+descript = "KamiCard este un studio Markdown auto-găzduit pentru carduri sociale. Scrieți Markdown în browser și paginați automat în seturi de carduri Xiaohongshu 3:4/9:16 și X 4:5/16:9, cu 8 teme de hârtie, evidențiere de cod, machete copertă/listă/citat și avertismente de depășire. Exportați PNG sau ZIP. Ciornele rămân în stocarea locală a browserului; nu este nevoie de cont, iar datele nu părăsesc niciodată NAS-ul."
+release_note = "1. Prima versiune: editare Markdown, paginare automată, 8 teme, export PNG/ZIP în mai multe dimensiuni."
+important = "Necesită instalarea și activarea DockerEngine din TOS App Center. Ciornele sunt salvate local în browser și se pierd la schimbarea browserului sau ștergerea datelor; exportați la timp. Serviciu web în modul port: nu expuneți portul direct la internet."
+
+[th-th]
+name = "KamiCard"
+auth = "gao"
+descript = "KamiCard คือสตูดิโอ Markdown สำหรับการ์ดโซเชียลที่โฮสต์เอง เขียน Markdown ในเบราว์เซอร์แล้วจัดหน้าเป็นชุดการ์ด Xiaohongshu 3:4/9:16 และ X 4:5/16:9 โดยอัตโนมัติ พร้อมธีมกระดาษ 8 แบบ การเน้นโค้ด เลย์เอาต์ปก/รายการ/คำคม และคำเตือนเนื้อหาเกิน ส่งออกเป็น PNG หรือ ZIP แบบร่างจะอยู่ในที่เก็บข้อมูลท้องถิ่นของเบราว์เซอร์ ไม่ต้องมีบัญชี และข้อมูลของคุณจะไม่ออกจาก NAS"
+release_note = "1. เผยแพร่ครั้งแรก: แก้ไข Markdown จัดหน้าอัตโนมัติ ธีม 8 แบบ ส่งออก PNG/ZIP หลายขนาด"
+important = "ต้องติดตั้งและเปิดใช้งาน DockerEngine จาก TOS App Center แบบร่างเก็บไว้ในเบราว์เซอร์และจะหายไปหากเปลี่ยนเบราว์เซอร์หรือล้างข้อมูล โปรดส่งออกให้ทันเวลา เป็นบริการเว็บโหมดพอร์ต อย่าเปิดพอร์ตสู่สาธารณะโดยตรง"
+
+[vi-vn]
+name = "KamiCard"
+auth = "gao"
+descript = "KamiCard là studio Markdown tự lưu trữ cho thẻ mạng xã hội. Viết Markdown trong trình duyệt và tự động phân trang thành bộ thẻ Xiaohongshu 3:4/9:16 và X 4:5/16:9, với 8 chủ đề giấy, tô sáng mã, bố cục bìa/danh sách/trích dẫn và cảnh báo tràn nội dung. Xuất PNG hoặc ZIP. Bản nháp nằm trong bộ nhớ cục bộ của trình duyệt; không cần tài khoản và dữ liệu của bạn không bao giờ rời khỏi NAS."
+release_note = "1. Phát hành lần đầu: chỉnh sửa Markdown, phân trang tự động, 8 chủ đề, xuất PNG/ZIP nhiều kích thước."
+important = "Yêu cầu cài đặt và bật DockerEngine từ TOS App Center. Bản nháp được lưu cục bộ trong trình duyệt và sẽ mất khi đổi trình duyệt hoặc xóa dữ liệu; hãy xuất kịp thời. Dịch vụ web chế độ cổng: không mở cổng trực tiếp ra internet."
+
+[id-id]
+name = "KamiCard"
+auth = "gao"
+descript = "KamiCard adalah studio Markdown yang di-host sendiri untuk kartu sosial. Tulis Markdown di browser dan paginasi otomatis menjadi set kartu Xiaohongshu 3:4/9:16 dan X 4:5/16:9, dengan 8 tema kertas, penyorotan kode, tata letak sampul/daftar/kutipan, dan peringatan overflow. Ekspor PNG atau ZIP. Draf tetap di penyimpanan lokal browser; tanpa akun dan data Anda tidak pernah meninggalkan NAS."
+release_note = "1. Rilis awal: pengeditan Markdown, paginasi otomatis, 8 tema, ekspor PNG/ZIP berbagai ukuran."
+important = "Memerlukan DockerEngine yang terpasang dan aktif dari TOS App Center. Draf disimpan lokal di browser dan hilang jika berganti browser atau menghapus data; ekspor tepat waktu. Layanan web mode port: jangan membuka port langsung ke internet."
+
+[ar-sa]
+name = "KamiCard"
+auth = "gao"
+descript = "KamiCard هو استوديو Markdown مستضاف ذاتيًا لبطاقات التواصل الاجتماعي. اكتب Markdown في المتصفح وقسّم المحتوى تلقائيًا إلى مجموعات بطاقات Xiaohongshu 3:4/9:16 و X 4:5/16:9، مع 8 سمات ورقية وتمييز للشيفرة وتخطيطات غلاف/قائمة/اقتباس وتنبيهات تجاوز المحتوى. صدّر بصيغة PNG أو ZIP. تبقى المسودات في التخزين المحلي للمتصفح؛ لا حاجة إلى حساب وبياناتك لا تغادر جهاز NAS أبدًا."
+release_note = "1. الإصدار الأول: تحرير Markdown، تقسيم تلقائي للصفحات، 8 سمات، تصدير PNG/ZIP بعدة مقاسات."
+important = "يتطلب تثبيت DockerEngine وتفعيله من TOS App Center. تُحفظ المسودات محليًا في المتصفح وتضيع عند تغيير المتصفح أو مسح البيانات؛ صدّر في الوقت المناسب. خدمة ويب بوضع المنفذ: لا تعرض المنفذ مباشرة للإنترنت."
+
+[he-il]
+name = "KamiCard"
+auth = "gao"
+descript = "KamiCard הוא סטודיו Markdown באירוח עצמי לכרטיסים חברתיים. כתבו Markdown בדפדפן וחלקו אוטומטית לערכות כרטיסים Xiaohongshu 3:4/9:16 ו-X 4:5/16:9, עם 8 ערכות נייר, הדגשת קוד, פריסות כריכה/רשימה/ציטוט ואזהרות גלישה. ייצאו PNG או ZIP. הטיוטות נשארות באחסון המקומי של הדפדפן; אין צורך בחשבון והנתונים שלכם לעולם אינם עוזבים את ה-NAS."
+release_note = "1. גרסה ראשונית: עריכת Markdown, חלוקה אוטומטית לעמודים, 8 ערכות, ייצוא PNG/ZIP במספר גדלים."
+important = "נדרשת התקנה והפעלה של DockerEngine מ-TOS App Center. הטיוטות נשמרות מקומית בדפדפן ואובדות במעבר דפדפן או מחיקת נתונים; ייצאו בזמן. שירות אינטרנט במצב פורט: אל תחשפו את הפורט ישירות לאינטרנט."
