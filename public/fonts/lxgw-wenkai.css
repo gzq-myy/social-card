@@ -1,0 +1,15 @@
+/* LXGW WenKai (霞鹜文楷) v1.530 — SIL Open Font License 1.1, see OFL.txt. Full TTFs for local/self-hosted deployment. */
+@font-face {
+  font-family: "LXGW WenKai";
+  src: url("./LXGWWenKai-Regular.ttf") format("truetype");
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+}
+@font-face {
+  font-family: "LXGW WenKai";
+  src: url("./LXGWWenKai-Medium.ttf") format("truetype");
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+}

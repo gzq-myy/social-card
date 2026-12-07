@@ -2,3 +2,5 @@ node_modules/
 dist/
 .DS_Store
 *.local
+# Font binaries are fetched at build time by scripts/fetch-fonts.mjs
+public/fonts/*.ttf

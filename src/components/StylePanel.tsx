@@ -53,7 +53,7 @@ export function StylePanel({ settings, onChange, onClose, onNotice }: Props) {
           <div className="inspector-choice">
             <span>字体搭配</span>
             <div className="segmented">
-              <button aria-pressed={settings.font === 'kai'} onClick={() => onChange({ font: 'kai' })}>仓耳今楷</button>
+              <button aria-pressed={settings.font === 'kai'} onClick={() => onChange({ font: 'kai' })}>霞鹜文楷</button>
               <button aria-pressed={settings.font === 'serif'} onClick={() => onChange({ font: 'serif' })}>思源宋体</button>
               <button aria-pressed={settings.font === 'sans'} onClick={() => onChange({ font: 'sans' })}>现代无衬线</button>
             </div>

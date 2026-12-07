@@ -64,7 +64,7 @@ async function fontCss(article: HTMLElement) {
   for (const sheet of [...document.styleSheets]) {
     if (!sheet.href) continue
     const address = new URL(sheet.href)
-    const local = address.origin === location.origin && address.pathname.endsWith('/fonts/tsanger-jinkai.css')
+    const local = address.origin === location.origin && address.pathname.endsWith('/fonts/lxgw-wenkai.css')
     if (!local && address.origin !== 'https://fonts.googleapis.com') continue
     let rules: CSSRule[]
     try { rules = [...sheet.cssRules] } catch { continue }
@@ -129,7 +129,7 @@ async function fontCss(article: HTMLElement) {
       const data = await fetchAsset(new URL(rawUrl.trim(), href).href)
       return rule.cssText.replace(source, 'url("' + data + '") format("woff2")')
     } catch {
-      if (local) throw new Error('仓耳今楷字体加载失败，请重试或切换字体后导出。')
+      if (local) throw new Error('霞鹜文楷字体加载失败，请重试或切换字体后导出。')
       return ''
     }
   }))).join('\n')
